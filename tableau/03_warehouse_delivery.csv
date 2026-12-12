@@ -1,0 +1,4 @@
+warehousename,delivered_shipments,on_time_shipments,late_shipments,on_time_percentage,average_days_late
+Atlanta Distribution,15,7,8,46.67,3.75
+Dallas Distribution,16,11,5,68.75,3.80
+Louisville Distribution,17,12,5,70.59,1.80

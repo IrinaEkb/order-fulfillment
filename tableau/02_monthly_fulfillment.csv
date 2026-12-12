@@ -1,0 +1,18 @@
+order_month,fulfillment_status,order_count,monthly_orders,fulfillment_percentage
+2026-06-01,Fully shipped,5,6,83.33
+2026-06-01,Partially shipped,1,6,16.67
+2026-07-01,Fully shipped,5,7,71.43
+2026-07-01,Partially shipped,1,7,14.29
+2026-07-01,Unshipped,1,7,14.29
+2026-08-01,Fully shipped,5,8,62.50
+2026-08-01,Partially shipped,2,8,25.00
+2026-08-01,Unshipped,1,8,12.50
+2026-09-01,Fully shipped,5,8,62.50
+2026-09-01,Partially shipped,2,8,25.00
+2026-09-01,Unshipped,1,8,12.50
+2026-10-01,Fully shipped,5,9,55.56
+2026-10-01,Partially shipped,3,9,33.33
+2026-10-01,Unshipped,1,9,11.11
+2026-11-01,Fully shipped,5,10,50.00
+2026-11-01,Partially shipped,3,10,30.00
+2026-11-01,Unshipped,2,10,20.00

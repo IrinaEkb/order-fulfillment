@@ -1,0 +1,2064 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='01_business_overview' inline='true' name='federated.0rnpeb41sehk8p14iq08506w24il' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='01_business_overview' name='textscan.1hyfxy00nscipj1b9r23q1dz8xl6'>
+            <connection class='textscan' directory='.' filename='01_business_overview.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1hyfxy00nscipj1b9r23q1dz8xl6' name='01_business_overview.csv' table='[01_business_overview#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='period_start' ordinal='0' />
+            <column datatype='date' name='period_end' ordinal='1' />
+            <column datatype='date' name='report_date' ordinal='2' />
+            <column datatype='integer' name='total_orders' ordinal='3' />
+            <column datatype='integer' name='total_customers' ordinal='4' />
+            <column datatype='integer' name='fully_shipped_orders' ordinal='5' />
+            <column datatype='integer' name='partially_shipped_orders' ordinal='6' />
+            <column datatype='integer' name='unshipped_orders' ordinal='7' />
+            <column datatype='integer' name='open_orders' ordinal='8' />
+            <column datatype='real' name='fulfillment_rate' ordinal='9' />
+            <column datatype='real' name='total_ordered_units' ordinal='10' />
+            <column datatype='real' name='total_shipped_units' ordinal='11' />
+            <column datatype='real' name='outstanding_units' ordinal='12' />
+            <column datatype='integer' name='total_products' ordinal='13' />
+            <column datatype='real' name='total_order_value' ordinal='14' />
+            <column datatype='real' name='outstanding_order_value' ordinal='15' />
+            <column datatype='integer' name='total_warehouses' ordinal='16' />
+            <column datatype='string' name='warehouse_locations' ordinal='17' />
+            <column datatype='integer' name='delivered_shipments' ordinal='18' />
+            <column datatype='integer' name='on_time_shipments' ordinal='19' />
+            <column datatype='integer' name='late_shipments' ordinal='20' />
+            <column datatype='real' name='on_time_delivery_rate' ordinal='21' />
+            <column datatype='real' name='average_days_late' ordinal='22' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[period_start]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>period_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period_end</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[period_end]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>period_end</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>report_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[report_date]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>report_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_orders]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_orders</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_customers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_customers]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_customers</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fully_shipped_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fully_shipped_orders]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>fully_shipped_orders</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>partially_shipped_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[partially_shipped_orders]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>partially_shipped_orders</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unshipped_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[unshipped_orders]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>unshipped_orders</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>open_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[open_orders]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>open_orders</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fulfillment_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fulfillment_rate]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>fulfillment_rate</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_ordered_units</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_ordered_units]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_ordered_units</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_shipped_units</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_shipped_units]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_shipped_units</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outstanding_units</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[outstanding_units]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>outstanding_units</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_products</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_products]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_products</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_order_value</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_order_value]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_order_value</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outstanding_order_value</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[outstanding_order_value]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>outstanding_order_value</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_warehouses</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_warehouses]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>total_warehouses</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>warehouse_locations</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[warehouse_locations]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>warehouse_locations</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>delivered_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[delivered_shipments]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>delivered_shipments</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>on_time_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[on_time_shipments]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>on_time_shipments</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>late_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[late_shipments]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>late_shipments</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>on_time_delivery_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[on_time_delivery_rate]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>on_time_delivery_rate</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>average_days_late</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[average_days_late]</local-name>
+            <parent-name>[01_business_overview.csv]</parent-name>
+            <remote-alias>average_days_late</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='01_business_overview.csv' datatype='table' name='[__tableau_internal_object_id__].[01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE]' role='measure' type='quantitative' />
+      <column caption='Average Days Late' datatype='real' default-format='n#,##0.00&quot; days&quot;;-#,##0.00&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+      <column caption='Delivered Shipments' datatype='integer' name='[delivered_shipments]' role='measure' type='quantitative' />
+      <column caption='Fulfillment Rate' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[fulfillment_rate]' role='measure' type='quantitative' />
+      <column caption='Fully Shipped Orders' datatype='integer' name='[fully_shipped_orders]' role='measure' type='quantitative' />
+      <column caption='Late Shipments' datatype='integer' name='[late_shipments]' role='measure' type='quantitative' />
+      <column caption='On Time Delivery Rate' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[on_time_delivery_rate]' role='measure' type='quantitative' />
+      <column caption='On Time Shipments' datatype='integer' name='[on_time_shipments]' role='measure' type='quantitative' />
+      <column caption='Open Orders' datatype='integer' name='[open_orders]' role='measure' type='quantitative' />
+      <column caption='Outstanding Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[outstanding_order_value]' role='measure' type='quantitative' />
+      <column caption='Outstanding Units' datatype='real' name='[outstanding_units]' role='measure' type='quantitative' />
+      <column caption='Partially Shipped Orders' datatype='integer' name='[partially_shipped_orders]' role='measure' type='quantitative' />
+      <column caption='Period End' datatype='date' name='[period_end]' role='dimension' type='ordinal' />
+      <column caption='Period Start' datatype='date' name='[period_start]' role='dimension' type='ordinal' />
+      <column caption='Report Date' datatype='date' name='[report_date]' role='dimension' type='ordinal' />
+      <column caption='Total Customers' datatype='integer' name='[total_customers]' role='measure' type='quantitative' />
+      <column caption='Total Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[total_order_value]' role='measure' type='quantitative' />
+      <column caption='Total Ordered Units' datatype='real' name='[total_ordered_units]' role='measure' type='quantitative' />
+      <column caption='Total Orders' datatype='integer' name='[total_orders]' role='measure' type='quantitative' />
+      <column caption='Total Products' datatype='integer' name='[total_products]' role='measure' type='quantitative' />
+      <column caption='Total Shipped Units' datatype='real' name='[total_shipped_units]' role='measure' type='quantitative' />
+      <column caption='Total Warehouses' datatype='integer' name='[total_warehouses]' role='measure' type='quantitative' />
+      <column caption='Unshipped Orders' datatype='integer' name='[unshipped_orders]' role='measure' type='quantitative' />
+      <column caption='Warehouse Locations' datatype='string' name='[warehouse_locations]' role='dimension' type='nominal' />
+      
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='01_business_overview.csv' id='01_business_overview.csv_8F63D4A2BBC3448AA347A1BBCD3EC3BE'>
+            <properties context=''>
+              <relation connection='textscan.1hyfxy00nscipj1b9r23q1dz8xl6' name='01_business_overview.csv' table='[01_business_overview#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='period_start' ordinal='0' />
+                  <column datatype='date' name='period_end' ordinal='1' />
+                  <column datatype='date' name='report_date' ordinal='2' />
+                  <column datatype='integer' name='total_orders' ordinal='3' />
+                  <column datatype='integer' name='total_customers' ordinal='4' />
+                  <column datatype='integer' name='fully_shipped_orders' ordinal='5' />
+                  <column datatype='integer' name='partially_shipped_orders' ordinal='6' />
+                  <column datatype='integer' name='unshipped_orders' ordinal='7' />
+                  <column datatype='integer' name='open_orders' ordinal='8' />
+                  <column datatype='real' name='fulfillment_rate' ordinal='9' />
+                  <column datatype='real' name='total_ordered_units' ordinal='10' />
+                  <column datatype='real' name='total_shipped_units' ordinal='11' />
+                  <column datatype='real' name='outstanding_units' ordinal='12' />
+                  <column datatype='integer' name='total_products' ordinal='13' />
+                  <column datatype='real' name='total_order_value' ordinal='14' />
+                  <column datatype='real' name='outstanding_order_value' ordinal='15' />
+                  <column datatype='integer' name='total_warehouses' ordinal='16' />
+                  <column datatype='string' name='warehouse_locations' ordinal='17' />
+                  <column datatype='integer' name='delivered_shipments' ordinal='18' />
+                  <column datatype='integer' name='on_time_shipments' ordinal='19' />
+                  <column datatype='integer' name='late_shipments' ordinal='20' />
+                  <column datatype='real' name='on_time_delivery_rate' ordinal='21' />
+                  <column datatype='real' name='average_days_late' ordinal='22' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='02_monthly_fulfillment' inline='true' name='federated.0r8ewlp03al7be17i78351hi0554' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='02_monthly_fulfillment' name='textscan.0arqbol0kzivpb1gjzxbw0p7jjcq'>
+            <connection class='textscan' directory='.' filename='02_monthly_fulfillment.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0arqbol0kzivpb1gjzxbw0p7jjcq' name='02_monthly_fulfillment.csv' table='[02_monthly_fulfillment#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='order_month' ordinal='0' />
+            <column datatype='string' name='fulfillment_status' ordinal='1' />
+            <column datatype='integer' name='order_count' ordinal='2' />
+            <column datatype='integer' name='monthly_orders' ordinal='3' />
+            <column datatype='real' name='fulfillment_percentage' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_month</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[order_month]</local-name>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias>order_month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fulfillment_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[fulfillment_status]</local-name>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias>fulfillment_status</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[order_count]</local-name>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias>order_count</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monthly_orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[monthly_orders]</local-name>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias>monthly_orders</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fulfillment_percentage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fulfillment_percentage]</local-name>
+            <parent-name>[02_monthly_fulfillment.csv]</parent-name>
+            <remote-alias>fulfillment_percentage</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='02_monthly_fulfillment.csv' datatype='table' name='[__tableau_internal_object_id__].[02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1]' role='measure' type='quantitative' />
+      <column caption='Fulfillment Percentage' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[fulfillment_percentage]' role='measure' type='quantitative' />
+      <column caption='Fulfillment Status' datatype='string' name='[fulfillment_status]' role='dimension' type='nominal' />
+      <column caption='Monthly Orders' datatype='integer' name='[monthly_orders]' role='measure' type='quantitative' />
+      <column caption='Order Count' datatype='integer' name='[order_count]' role='measure' type='quantitative' />
+      <column caption='Order Month' datatype='date' name='[order_month]' role='dimension' type='ordinal' />
+      <column-instance column='[fulfillment_status]' derivation='None' name='[none:fulfillment_status:nk]' pivot='key' type='nominal' />
+      
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:fulfillment_status:nk]' type='palette'>
+            <map to='#59a14f'>
+              <bucket>&quot;Fully shipped&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Unshipped&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Partially shipped&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='02_monthly_fulfillment.csv' id='02_monthly_fulfillment.csv_E3D32C2208F64040ADFE1F240DFACBE1'>
+            <properties context=''>
+              <relation connection='textscan.0arqbol0kzivpb1gjzxbw0p7jjcq' name='02_monthly_fulfillment.csv' table='[02_monthly_fulfillment#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='order_month' ordinal='0' />
+                  <column datatype='string' name='fulfillment_status' ordinal='1' />
+                  <column datatype='integer' name='order_count' ordinal='2' />
+                  <column datatype='integer' name='monthly_orders' ordinal='3' />
+                  <column datatype='real' name='fulfillment_percentage' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='03_warehouse_delivery' inline='true' name='federated.0bbtr9k05i2h8v1e8w70p1hrv8is' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='03_warehouse_delivery' name='textscan.17se0a81ji6lfl1fjdsrt127ef30'>
+            <connection class='textscan' directory='.' filename='03_warehouse_delivery.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.17se0a81ji6lfl1fjdsrt127ef30' name='03_warehouse_delivery.csv' table='[03_warehouse_delivery#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='warehousename' ordinal='0' />
+            <column datatype='integer' name='delivered_shipments' ordinal='1' />
+            <column datatype='integer' name='on_time_shipments' ordinal='2' />
+            <column datatype='integer' name='late_shipments' ordinal='3' />
+            <column datatype='real' name='on_time_percentage' ordinal='4' />
+            <column datatype='real' name='average_days_late' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>warehousename</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[warehousename]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>warehousename</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>delivered_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[delivered_shipments]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>delivered_shipments</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>on_time_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[on_time_shipments]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>on_time_shipments</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>late_shipments</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[late_shipments]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>late_shipments</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>on_time_percentage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[on_time_percentage]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>on_time_percentage</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>average_days_late</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[average_days_late]</local-name>
+            <parent-name>[03_warehouse_delivery.csv]</parent-name>
+            <remote-alias>average_days_late</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Warehouse State' datatype='string' name='[Calculation_3600425032138752]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+        <calculation class='tableau' formula='IF CONTAINS([warehousename], &quot;Louisville&quot;) THEN&#10;    &quot;Kentucky&quot;&#10;ELSEIF CONTAINS([warehousename], &quot;Dallas&quot;) THEN&#10;    &quot;Texas&quot;&#10;ELSEIF CONTAINS([warehousename], &quot;Atlanta&quot;) THEN&#10;    &quot;Georgia&quot;&#10;END' />
+      </column>
+      <column caption='03_warehouse_delivery.csv' datatype='table' name='[__tableau_internal_object_id__].[03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3]' role='measure' type='quantitative' />
+      <column caption='Average Days Late' datatype='real' default-format='n#,##0.0&quot; days&quot;;-#,##0.0&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+      <column caption='Delivered Shipments' datatype='integer' name='[delivered_shipments]' role='measure' type='quantitative' />
+      <column caption='Late Shipments' datatype='integer' name='[late_shipments]' role='measure' type='quantitative' />
+      <column caption='On Time Percentage' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[on_time_percentage]' role='measure' type='quantitative' />
+      <column caption='On Time Shipments' datatype='integer' name='[on_time_shipments]' role='measure' type='quantitative' />
+      <column caption='Warehousename' datatype='string' name='[warehousename]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;Atlanta Distribution&quot;' value='Atlanta ' />
+          <alias key='&quot;Dallas Distribution&quot;' value='Dallas ' />
+          <alias key='&quot;Louisville Distribution&quot;' value='Louisville ' />
+        </aliases>
+      </column>
+      
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='03_warehouse_delivery.csv' id='03_warehouse_delivery.csv_4C58064B1C074DBCBDD6598D2C2ACEC3'>
+            <properties context=''>
+              <relation connection='textscan.17se0a81ji6lfl1fjdsrt127ef30' name='03_warehouse_delivery.csv' table='[03_warehouse_delivery#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='warehousename' ordinal='0' />
+                  <column datatype='integer' name='delivered_shipments' ordinal='1' />
+                  <column datatype='integer' name='on_time_shipments' ordinal='2' />
+                  <column datatype='integer' name='late_shipments' ordinal='3' />
+                  <column datatype='real' name='on_time_percentage' ordinal='4' />
+                  <column datatype='real' name='average_days_late' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Average Days Late'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='Average Days Late' datatype='real' default-format='n#,##0.00&quot; days&quot;;-#,##0.00&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+            <column-instance column='[average_days_late]' derivation='Sum' name='[sum:average_days_late:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:average_days_late:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:average_days_late:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Average Days Late</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F4127BFB-A72C-439A-AF7F-E278EEF9B255}' />
+    </worksheet>
+    <worksheet name='Average Delivery Delay'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontname='Tableau Book'>Average Delivery Delay</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='03_warehouse_delivery' name='federated.0bbtr9k05i2h8v1e8w70p1hrv8is' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bbtr9k05i2h8v1e8w70p1hrv8is'>
+            <column caption='Average Days Late' datatype='real' default-format='n#,##0.0&quot; days&quot;;-#,##0.0&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+            <column caption='Delivered Shipments' datatype='integer' name='[delivered_shipments]' role='measure' type='quantitative' />
+            <column caption='Late Shipments' datatype='integer' name='[late_shipments]' role='measure' type='quantitative' />
+            <column-instance column='[warehousename]' derivation='None' name='[none:warehousename:nk]' pivot='key' type='nominal' />
+            <column-instance column='[average_days_late]' derivation='Sum' name='[sum:average_days_late:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[delivered_shipments]' derivation='Sum' name='[sum:delivered_shipments:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[late_shipments]' derivation='Sum' name='[sum:late_shipments:qk]' pivot='key' type='quantitative' />
+            <column caption='Warehousename' datatype='string' name='[warehousename]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Atlanta Distribution&quot;' value='Atlanta ' />
+                <alias key='&quot;Dallas Distribution&quot;' value='Dallas ' />
+                <alias key='&quot;Louisville Distribution&quot;' value='Louisville ' />
+              </aliases>
+            </column>
+          </datasource-dependencies>
+          <computed-sort column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]' direction='DESC' using='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]' />
+          <filter class='quantitative' column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]' included-values='in-range'>
+            <min>1.8</min>
+            <max>3.7999999999999998</max>
+          </filter>
+          <slices>
+            <column>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:late_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:delivered_shipments:qk]' />
+              <text column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]</rows>
+        <cols>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]</cols>
+      </table>
+      <simple-id uuid='{B1C13E32-E39D-426A-A013-87D64B55BF0E}' />
+    </worksheet>
+    <worksheet name='Fulfillment Rate'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='Fulfillment Rate' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[fulfillment_rate]' role='measure' type='quantitative' />
+            <column-instance column='[fulfillment_rate]' derivation='Sum' name='[sum:fulfillment_rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:fulfillment_rate:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:fulfillment_rate:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Fulfillment Rate</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4504D9FD-584D-4470-89AD-8C39AEA418AE}' />
+    </worksheet>
+    <worksheet name='KPI - Total Orders'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column-instance column='[total_orders]' derivation='Sum' name='[sum:total_orders:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Orders' datatype='integer' name='[total_orders]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:total_orders:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:total_orders:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontname='Benton Sans Book' fontsize='12'>KPI Total Orders</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{AA02B9E2-D0EE-4A05-9D7B-DF5CD82361D1}' />
+    </worksheet>
+    <worksheet name='Monthly Fulfillment'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Tableau Book'>Order Fulfillment Performance by Month</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_monthly_fulfillment' name='federated.0r8ewlp03al7be17i78351hi0554' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0r8ewlp03al7be17i78351hi0554'>
+            <column caption='Fulfillment Percentage' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[fulfillment_percentage]' role='measure' type='quantitative' />
+            <column caption='Fulfillment Status' datatype='string' name='[fulfillment_status]' role='dimension' type='nominal' />
+            <column-instance column='[monthly_orders]' derivation='Min' name='[min:monthly_orders:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[order_month]' derivation='Month' name='[mn:order_month:ok]' pivot='key' type='ordinal' />
+            <column caption='Monthly Orders' datatype='integer' name='[monthly_orders]' role='measure' type='quantitative' />
+            <column-instance column='[fulfillment_status]' derivation='None' name='[none:fulfillment_status:nk]' pivot='key' type='nominal' />
+            <column caption='Order Count' datatype='integer' name='[order_count]' role='measure' type='quantitative' />
+            <column caption='Order Month' datatype='date' name='[order_month]' role='dimension' type='ordinal' />
+            <column-instance column='[fulfillment_percentage]' derivation='Sum' name='[sum:fulfillment_percentage:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[order_count]' derivation='Sum' name='[sum:order_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]' />
+              <tooltip column='[federated.0r8ewlp03al7be17i78351hi0554].[sum:order_count:qk]' />
+              <tooltip column='[federated.0r8ewlp03al7be17i78351hi0554].[min:monthly_orders:qk]' />
+              <text column='[federated.0r8ewlp03al7be17i78351hi0554].[sum:fulfillment_percentage:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0r8ewlp03al7be17i78351hi0554].[sum:fulfillment_percentage:qk]</rows>
+        <cols>[federated.0r8ewlp03al7be17i78351hi0554].[mn:order_month:ok]</cols>
+      </table>
+      <simple-id uuid='{B9DB2C61-8243-4D84-8A1D-79EAB96ABEA4}' />
+    </worksheet>
+    <worksheet name='On Time Delivery Rate'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='On Time Delivery Rate' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[on_time_delivery_rate]' role='measure' type='quantitative' />
+            <column-instance column='[on_time_delivery_rate]' derivation='Sum' name='[sum:on_time_delivery_rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:on_time_delivery_rate:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:on_time_delivery_rate:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>On Time Delivery Rate</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5E46BD5A-72B6-4083-94D5-3D93ADBC3ACF}' />
+    </worksheet>
+    <worksheet name='Open Orders'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='Open Orders' datatype='integer' name='[open_orders]' role='measure' type='quantitative' />
+            <column-instance column='[open_orders]' derivation='Sum' name='[sum:open_orders:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:open_orders:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:open_orders:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Open Orders</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{16FBA2EC-E361-4EEB-AEB1-7E149BB4DEA0}' />
+    </worksheet>
+    <worksheet name='Outstanding Order Value'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='Outstanding Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[outstanding_order_value]' role='measure' type='quantitative' />
+            <column-instance column='[outstanding_order_value]' derivation='Sum' name='[sum:outstanding_order_value:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:outstanding_order_value:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:outstanding_order_value:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Outstanding Order Value</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5C44BA79-D404-4529-B682-4ED3D86D00BE}' />
+    </worksheet>
+    <worksheet name='Outstanding Units'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column caption='Outstanding Units' datatype='real' name='[outstanding_units]' role='measure' type='quantitative' />
+            <column-instance column='[outstanding_units]' derivation='Sum' name='[sum:outstanding_units:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:outstanding_units:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:outstanding_units:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Outstanding Units</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D3A12724-0292-42BE-A767-BCCCC41762AF}' />
+    </worksheet>
+    <worksheet name='Total Order Value'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_business_overview' name='federated.0rnpeb41sehk8p14iq08506w24il' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rnpeb41sehk8p14iq08506w24il'>
+            <column-instance column='[total_order_value]' derivation='Sum' name='[sum:total_order_value:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[total_order_value]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0rnpeb41sehk8p14iq08506w24il].[sum:total_order_value:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'><![CDATA[<[federated.0rnpeb41sehk8p14iq08506w24il].[sum:total_order_value:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontsize='12'>Total Order Value</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1ABD2BDE-E01E-4309-9CF4-9C517DDA73C5}' />
+    </worksheet>
+    <worksheet name='Warehouse Delivery Performance'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontname='Tableau Book'>Warehouse Delivery Performance</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='03_warehouse_delivery' name='federated.0bbtr9k05i2h8v1e8w70p1hrv8is' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bbtr9k05i2h8v1e8w70p1hrv8is'>
+            <column caption='Average Days Late' datatype='real' default-format='n#,##0.0&quot; days&quot;;-#,##0.0&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+            <column caption='Delivered Shipments' datatype='integer' name='[delivered_shipments]' role='measure' type='quantitative' />
+            <column caption='Late Shipments' datatype='integer' name='[late_shipments]' role='measure' type='quantitative' />
+            <column-instance column='[warehousename]' derivation='None' name='[none:warehousename:nk]' pivot='key' type='nominal' />
+            <column caption='On Time Percentage' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[on_time_percentage]' role='measure' type='quantitative' />
+            <column caption='On Time Shipments' datatype='integer' name='[on_time_shipments]' role='measure' type='quantitative' />
+            <column-instance column='[average_days_late]' derivation='Sum' name='[sum:average_days_late:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[delivered_shipments]' derivation='Sum' name='[sum:delivered_shipments:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[late_shipments]' derivation='Sum' name='[sum:late_shipments:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[on_time_percentage]' derivation='Sum' name='[sum:on_time_percentage:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[on_time_shipments]' derivation='Sum' name='[sum:on_time_shipments:qk]' pivot='key' type='quantitative' />
+            <column caption='Warehousename' datatype='string' name='[warehousename]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Atlanta Distribution&quot;' value='Atlanta ' />
+                <alias key='&quot;Dallas Distribution&quot;' value='Dallas ' />
+                <alias key='&quot;Louisville Distribution&quot;' value='Louisville ' />
+              </aliases>
+            </column>
+          </datasource-dependencies>
+          <computed-sort column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]' direction='DESC' using='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' field-type='quantitative' max='100.0' min='0.0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' palette='red_green_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:delivered_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:late_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]' />
+              <text column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]</rows>
+        <cols>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]</cols>
+      </table>
+      <simple-id uuid='{DF1D0DA7-51BB-4939-B611-3BC87CF7E439}' />
+    </worksheet>
+    <worksheet name='Warehouse Map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontname='Tableau Book'>Warehouse Map</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='03_warehouse_delivery' name='federated.0bbtr9k05i2h8v1e8w70p1hrv8is' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0bbtr9k05i2h8v1e8w70p1hrv8is'>
+            <column caption='Warehouse State' datatype='string' name='[Calculation_3600425032138752]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <calculation class='tableau' formula='IF CONTAINS([warehousename], &quot;Louisville&quot;) THEN&#10;    &quot;Kentucky&quot;&#10;ELSEIF CONTAINS([warehousename], &quot;Dallas&quot;) THEN&#10;    &quot;Texas&quot;&#10;ELSEIF CONTAINS([warehousename], &quot;Atlanta&quot;) THEN&#10;    &quot;Georgia&quot;&#10;END' />
+            </column>
+            <column-instance column='[warehousename]' derivation='Attribute' name='[attr:warehousename:nk]' pivot='key' type='nominal' />
+            <column caption='Average Days Late' datatype='real' default-format='n#,##0.0&quot; days&quot;;-#,##0.0&quot; days&quot;' name='[average_days_late]' role='measure' type='quantitative' />
+            <column caption='Delivered Shipments' datatype='integer' name='[delivered_shipments]' role='measure' type='quantitative' />
+            <column caption='Late Shipments' datatype='integer' name='[late_shipments]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_3600425032138752]' derivation='None' name='[none:Calculation_3600425032138752:nk]' pivot='key' type='nominal' />
+            <column caption='On Time Percentage' datatype='real' default-format='n#,##0.0&quot; %&quot;;-#,##0.0&quot; %&quot;' name='[on_time_percentage]' role='measure' type='quantitative' />
+            <column caption='On Time Shipments' datatype='integer' name='[on_time_shipments]' role='measure' type='quantitative' />
+            <column-instance column='[average_days_late]' derivation='Sum' name='[sum:average_days_late:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[delivered_shipments]' derivation='Sum' name='[sum:delivered_shipments:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[late_shipments]' derivation='Sum' name='[sum:late_shipments:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[on_time_percentage]' derivation='Sum' name='[sum:on_time_percentage:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[on_time_shipments]' derivation='Sum' name='[sum:on_time_shipments:qk]' pivot='key' type='quantitative' />
+            <column caption='Warehousename' datatype='string' name='[warehousename]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Atlanta Distribution&quot;' value='Atlanta ' />
+                <alias key='&quot;Dallas Distribution&quot;' value='Dallas ' />
+                <alias key='&quot;Louisville Distribution&quot;' value='Louisville ' />
+              </aliases>
+            </column>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[Longitude (generated)]' field-type='quantitative' max='-8855703.7163152099' min='-12015342.709635906' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[Latitude (generated)]' field-type='quantitative' max='5050781.5627545929' min='2671203.0793640474' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-diverging'>
+                <color>#e15759</color>
+                <color>#e06365</color>
+                <color>#df6f70</color>
+                <color>#de7b7c</color>
+                <color>#de8788</color>
+                <color>#dd9394</color>
+                <color>#dc9fa0</color>
+                <color>#dbaaab</color>
+                <color>#dbb6b7</color>
+                <color>#dac2c2</color>
+                <color>#d9cdcd</color>
+                <color>#d9d9d9</color>
+                <color>#cbd3ca</color>
+                <color>#becebb</color>
+                <color>#b1c9ad</color>
+                <color>#a4c4a0</color>
+                <color>#98bf93</color>
+                <color>#8cba86</color>
+                <color>#81b57a</color>
+                <color>#76b06e</color>
+                <color>#6cab63</color>
+                <color>#62a659</color>
+                <color>#59a14f</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[attr:warehousename:nk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:delivered_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:late_shipments:qk]' />
+              <tooltip column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:average_days_late:qk]' />
+              <text column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' />
+              <lod column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:Calculation_3600425032138752:nk]' />
+              <geometry column='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[Latitude (generated)]</rows>
+        <cols>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{65DA5321-EC20-4F3F-8342-D7DDAFDDDEE3}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Operations Dashboard'>
+      <style />
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='68555' id='19' param='horz' type-v2='layout-flow' w='98666' x='667' y='889'>
+            <zone h='68555' id='3' param='vert' type-v2='layout-flow' w='98666' x='667' y='889'>
+              <zone fixed-size='106' forceUpdate='true' h='12667' id='5' is-fixed='true' type-v2='text' w='98666' x='667' y='889'>
+                <formatted-text>
+                  <run bold='true' fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='24'>Order Fulfillment &amp; Delivery Performance</run>
+                  <run fontalignment='1'>Æ&#10;</run>
+                  <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='15'>Reporting period: June-November 2026</run>
+                  <run fontalignment='1'>Æ&#10;</run>
+                  <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='12'>12 customers | 12 products | 3 distribution centers</run>
+                  <run fontalignment='1'>Æ&#10;</run>
+                  <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book'>Monitoring order fulfillment, outstanding customer commitments, and warehouse delivery performance.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='78' h='8667' id='6' is-fixed='true' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='98666' x='667' y='13556'>
+                <zone h='8666' id='7' name='KPI - Total Orders' show-title='false' w='24666' x='667' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='8666' id='8' name='Total Order Value' show-title='false' w='24667' x='25333' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='8666' id='9' name='Fulfillment Rate' show-title='false' w='24667' x='50000' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='8666' id='10' name='Open Orders' show-title='false' w='24666' x='74667' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone fixed-size='71' h='7889' id='11' is-fixed='true' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='98666' x='667' y='22223'>
+                <zone h='7889' id='13' name='Outstanding Order Value' show-title='false' w='24666' x='667' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='7889' id='12' name='Outstanding Units' show-title='false' w='24667' x='25333' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='7889' id='14' name='On Time Delivery Rate' show-title='false' w='24667' x='50000' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='7889' id='15' name='Average Days Late' show-title='false' w='24666' x='74667' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='39332' id='26' is-fixed='true' type-v2='layout-basic' w='98666' x='667' y='30112'>
+                <zone h='39332' id='28' is-fixed='true' type-v2='layout-basic' w='60416' x='667' y='30112'>
+                  <zone h='39332' id='29' is-fixed='true' type-v2='layout-basic' w='60416' x='667' y='30112'>
+                    <zone h='33332' id='16' param='vert' type-v2='layout-flow' w='60416' x='667' y='30112'>
+                      <zone h='33332' id='17' name='Monthly Fulfillment' w='60416' x='667' y='30112'>
+                        <layout-cache cell-count-w='6' minheight='184' non-cell-size-w='83' type-h='scalable' type-w='cell' />
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                    <zone h='6000' id='30' param='vert' type-v2='layout-flow' w='60416' x='667' y='63444'>
+                      <zone fixed-size='58' h='6000' id='20' is-fixed='true' name='Monthly Fulfillment' pane-specification-id='0' param='[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]' type-v2='color' w='60416' x='667' y='63444'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                  </zone>
+                </zone>
+                <zone h='39332' id='27' param='vert' type-v2='layout-flow' w='38250' x='61083' y='30112'>
+                  <zone h='33332' id='21' name='Warehouse Map' w='38250' x='61083' y='30112'>
+                    <layout-cache minheight='244' minwidth='202' type-h='scalable' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='46' h='6000' id='22' is-fixed='true' name='Warehouse Map' pane-specification-id='0' param='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' type-v2='color' w='38250' x='61083' y='63444'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='29667' id='23' param='horz' type-v2='layout-flow' w='98666' x='667' y='69444'>
+            <zone h='29667' id='25' name='Average Delivery Delay' w='49333' x='667' y='69444'>
+              <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='29667' id='24' name='Warehouse Delivery Performance' w='49333' x='50000' y='69444'>
+              <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1950' minheight='1950' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='34' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='33' param='vert' type-v2='layout-flow' w='98666' x='667' y='889'>
+                <zone fixed-size='106' forceUpdate='true' h='12667' id='5' type-v2='text' w='98666' x='667' y='889'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='24'>Order Fulfillment &amp; Delivery Performance</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='15'>Reporting period: June-November 2026</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='12'>12 customers | 12 products | 3 distribution centers</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#4e79a7' fontname='Benton Sans Book'>Monitoring order fulfillment, outstanding customer commitments, and warehouse delivery performance.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='70' h='8666' id='7' is-fixed='true' name='KPI - Total Orders' show-title='false' w='24666' x='667' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='70' h='8666' id='8' is-fixed='true' name='Total Order Value' show-title='false' w='24667' x='25333' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='70' h='8666' id='9' is-fixed='true' name='Fulfillment Rate' show-title='false' w='24667' x='50000' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='70' h='8666' id='10' is-fixed='true' name='Open Orders' show-title='false' w='24666' x='74667' y='13556'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='63' h='7889' id='13' is-fixed='true' name='Outstanding Order Value' show-title='false' w='24666' x='667' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='63' h='7889' id='12' is-fixed='true' name='Outstanding Units' show-title='false' w='24667' x='25333' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='63' h='7889' id='14' is-fixed='true' name='On Time Delivery Rate' show-title='false' w='24667' x='50000' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='63' h='7889' id='15' is-fixed='true' name='Average Days Late' show-title='false' w='24666' x='74667' y='22222'>
+                  <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33332' id='17' is-fixed='true' name='Monthly Fulfillment' w='60416' x='667' y='30112'>
+                  <layout-cache cell-count-w='6' minheight='184' non-cell-size-w='83' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='58' h='6000' id='20' name='Monthly Fulfillment' pane-specification-id='0' param='[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]' type-v2='color' w='60416' x='667' y='63444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33332' id='21' is-fixed='true' name='Warehouse Map' w='38250' x='61083' y='30112'>
+                  <layout-cache minheight='244' minwidth='202' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='46' h='6000' id='22' name='Warehouse Map' pane-specification-id='0' param='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' type-v2='color' w='38250' x='61083' y='63444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='259' h='29667' id='25' is-fixed='true' name='Average Delivery Delay' w='49333' x='667' y='69444'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='259' h='29667' id='24' is-fixed='true' name='Warehouse Delivery Performance' w='49333' x='50000' y='69444'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{22FDE3AA-3C8F-47CF-8586-F6E43B5A102B}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='72'>
+    <window class='worksheet' name='KPI - Total Orders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5DCEF430-7FC0-4CFA-8EB6-B43C1FCC8D6E}' />
+    </window>
+    <window class='worksheet' name='Total Order Value'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E86EA1D3-A1A5-448E-B837-313A3A989A0D}' />
+    </window>
+    <window class='worksheet' name='Fulfillment Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3D7BFD1F-25C9-4147-9546-59D27D2D6E0B}' />
+    </window>
+    <window class='worksheet' name='Open Orders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BE10CAA0-4797-455C-B8C5-1EB9892B3B7B}' />
+    </window>
+    <window class='worksheet' name='Outstanding Units'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{197C28CA-A5FF-4BD1-9A87-0D5B776E2E03}' />
+    </window>
+    <window class='worksheet' name='Outstanding Order Value'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{967BD784-8222-447D-AF37-0F50933E3EB3}' />
+    </window>
+    <window class='worksheet' name='On Time Delivery Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77BB5FBF-F5A0-4711-BB86-DAD88EA0004D}' />
+    </window>
+    <window class='worksheet' name='Average Days Late'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D76A7921-7E77-4904-BC9F-6A39FFBC8B84}' />
+    </window>
+    <window class='worksheet' name='Monthly Fulfillment'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]</field>
+            <field>[federated.0r8ewlp03al7be17i78351hi0554].[yr:order_month:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{82A33DE5-895C-4A29-9BD8-10D8B4867D5C}' />
+    </window>
+    <window class='worksheet' name='Warehouse Delivery Performance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F20D11A3-DBC4-4585-9A97-6493DB9A2374}' />
+    </window>
+    <window class='worksheet' name='Average Delivery Delay'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{417E0FAB-95FC-4EFD-A5B9-421F243F8F22}' />
+    </window>
+    <window class='worksheet' name='Warehouse Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[sum:on_time_percentage:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0bbtr9k05i2h8v1e8w70p1hrv8is].[none:warehousename:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A2138A65-2BB0-43E5-86C2-31F5B7649AF6}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Operations Dashboard'>
+      <viewpoints>
+        <viewpoint name='Average Days Late'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Average Delivery Delay' />
+        <viewpoint name='Fulfillment Rate'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Total Orders'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Monthly Fulfillment'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0r8ewlp03al7be17i78351hi0554].[none:fulfillment_status:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='On Time Delivery Rate'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Open Orders'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Outstanding Order Value'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Outstanding Units'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Order Value'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Warehouse Delivery Performance' />
+        <viewpoint name='Warehouse Map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{75E587FC-ADA4-429E-9460-E31275FC26DB}' />
+    </window>
+  </windows>
+</workbook>

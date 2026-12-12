@@ -1,0 +1,2 @@
+period_start,period_end,report_date,total_orders,total_customers,fully_shipped_orders,partially_shipped_orders,unshipped_orders,open_orders,fulfillment_rate,total_ordered_units,total_shipped_units,outstanding_units,total_products,total_order_value,outstanding_order_value,total_warehouses,warehouse_locations,delivered_shipments,on_time_shipments,late_shipments,on_time_delivery_rate,average_days_late
+2026-06-01,2026-11-30,2026-12-11,48,12,30,12,6,18,62.50,3393.000000,2730.000000,663.000000,12,157681.20,43140.00,3,"Atlanta, GA; Dallas, TX; Louisville, KY",48,30,18,62.50,3.22

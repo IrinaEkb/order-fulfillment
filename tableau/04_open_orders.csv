@@ -1,0 +1,19 @@
+customer,purchase_order,product,requested_delivery,expected_ship,next_follow_up,units,open_usd
+Apex Panel Integration,PO-202611-10,Industrial relay 24V,2026-11-20,2026-12-18,2026-12-12,64,1760.00
+Evergreen Automation,PO-202608-07,Industrial relay 24V,2026-08-17,2026-12-22,2026-12-12,33,907.50
+Ironwood Electrical Distribution,PO-202609-07,Industrial relay 24V,2026-09-17,2026-12-22,2026-12-12,31,852.50
+Evergreen Automation,PO-202611-06,Industrial relay 24V,2026-11-16,2026-12-22,2026-12-12,25,687.50
+Apex Panel Integration,PO-202610-07,Industrial relay 24V,2026-10-17,2026-12-22,2026-12-12,24,660.00
+Apex Panel Integration,PO-202607-06,Industrial relay 24V,2026-07-16,2026-12-22,2026-12-12,10,275.00
+Juniper Process Systems,PO-202608-08,Surge protector Type 2,2026-08-18,2026-12-23,2026-12-13,90,8550.00
+Juniper Process Systems,PO-202611-07,Surge protector Type 2,2026-11-17,2026-12-23,2026-12-13,55,5225.00
+Frontier Machine Works,PO-202607-07,Surge protector Type 2,2026-07-17,2026-12-23,2026-12-13,51,4845.00
+Bluegrass Industrial Supply,PO-202609-08,Surge protector Type 2,2026-09-18,2026-12-23,2026-12-13,32,3040.00
+Frontier Machine Works,PO-202610-08,Surge protector Type 2,2026-10-18,2026-12-23,2026-12-13,24,2280.00
+Keystone Switchgear,PO-202610-09,Industrial relay 24V,2026-10-19,2026-12-24,2026-12-14,88,2420.00
+Cedar Valley Controls,PO-202611-08,Industrial relay 24V,2026-11-18,2026-12-24,2026-12-14,12,330.00
+Granite Power Systems,PO-202606-06,Industrial relay 24V,2026-06-16,2026-12-24,2026-12-14,7,192.50
+Harbor Equipment Group,PO-202611-09,Surge protector Type 2,2026-11-19,2026-12-25,2026-12-15,47,4465.00
+Delta Electrical Services,PO-202609-06,Surge protector Type 2,2026-09-16,2026-12-21,2026-12-15,37,3515.00
+Harbor Equipment Group,PO-202610-06,Surge protector Type 2,2026-10-16,2026-12-21,2026-12-15,21,1995.00
+Lakeview Facility Solutions,PO-202608-06,Surge protector Type 2,2026-08-16,2026-12-21,2026-12-15,12,1140.00

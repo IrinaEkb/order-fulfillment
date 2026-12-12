@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <rect width="1200" height="360" fill="#132f46"/>
+  <rect x="0" y="338" width="1200" height="22" fill="#08786f"/>
+  <circle cx="110" cy="112" r="48" fill="#d9efec"/>
+  <path d="M80 98h60v38H80zM88 86h44v12H88zM91 107h12v9H91zm19 0h12v9h-12zm19 0h6v9h-6zm-38 17h12v7H91zm19 0h12v7h-12zm19 0h6v7h-6z" fill="#08786f"/>
+  <text x="190" y="105" fill="#85ded1" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="2">POSTGRESQL DATABASE DESIGN</text>
+  <text x="190" y="176" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Order Fulfillment &amp; Delivery Operations</text>
+  <text x="190" y="230" fill="#d9e4ec" font-family="Arial, Helvetica, sans-serif" font-size="26">Relational modeling • business rules • transactions • operational reporting</text>
+  <text x="190" y="291" fill="#85ded1" font-family="Arial, Helvetica, sans-serif" font-size="22">PostgreSQL  •  SQL  •  Crow's Foot ERD  •  Tableau</text>
+</svg>
